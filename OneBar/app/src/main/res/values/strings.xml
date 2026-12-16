@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">OneBar</string>
+    <string name="a11y_desc">Dipakai hanya untuk menampilkan bar status kustom (overlay) di atas bar status asli. OneBar tidak membaca layar atau isi aplikasi apa pun.</string>
+</resources>
